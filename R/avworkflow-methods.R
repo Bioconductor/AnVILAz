@@ -41,7 +41,7 @@ NULL
 .avworkflow_job <-
     function(x)
 {
-    vals <- structure(.CBAS_VALUES, .Names = .CBAS_VALUES)
+    vals <- structure(.CBAS_VALUES, names = .CBAS_VALUES)
     listvals <- lapply(vals, .jmespath_template, x = x)
     do.call(data.frame, listvals) |>
         tibble::as_tibble()

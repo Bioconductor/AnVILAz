@@ -145,7 +145,7 @@ setMethod("avworkspace_clone", signature = c(platform = "azure"),
                     namespace = to_namespace,
                     name = to_name,
                     authorizationDomain = list(), # []
-                    attributes = structure(list(), .Names = character()), # {}
+                    attributes = structure(list(), names = character()), # {}
                     copyFilesWithPrefix = "analyses/",
                     # createdBy = userName,
                     bucketLocation = bucket_location,

@@ -5,9 +5,15 @@
 \alias{azure-class}
 \alias{.azure}
 \alias{azure}
+\alias{show,azure-method}
 \title{Azure platform class}
 \usage{
 azure()
+
+\S4method{show}{azure}(object)
+}
+\arguments{
+\item{object}{An object of class \code{azure}.}
 }
 \value{
 An object of class \code{azure}.

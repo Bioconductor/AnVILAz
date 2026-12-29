@@ -39,49 +39,59 @@ exportMethods(avworkspaces)
 exportMethods(has_avworkspace)
 exportMethods(show)
 importClassesFrom(AnVILBase,Platform)
-importFrom(AnVILBase,avbackup)
-importFrom(AnVILBase,avcopy)
-importFrom(AnVILBase,avlist)
-importFrom(AnVILBase,avnotebooks)
-importFrom(AnVILBase,avnotebooks_delocalize)
-importFrom(AnVILBase,avnotebooks_localize)
-importFrom(AnVILBase,avremove)
-importFrom(AnVILBase,avrestore)
-importFrom(AnVILBase,avstorage)
-importFrom(AnVILBase,avtable)
-importFrom(AnVILBase,avtable_delete)
-importFrom(AnVILBase,avtable_delete_values)
-importFrom(AnVILBase,avtable_import)
-importFrom(AnVILBase,avtable_import_set)
-importFrom(AnVILBase,avtables)
-importFrom(AnVILBase,avworkflow_jobs)
-importFrom(AnVILBase,avworkspace)
-importFrom(AnVILBase,avworkspace_clone)
-importFrom(AnVILBase,avworkspace_name)
-importFrom(AnVILBase,avworkspace_namespace)
-importFrom(AnVILBase,avworkspaces)
-importFrom(AnVILBase,cloud_platform)
-importFrom(AnVILBase,has_avworkspace)
-importFrom(BiocBaseUtils,isCharacter)
-importFrom(BiocBaseUtils,isScalarCharacter)
-importFrom(BiocBaseUtils,isScalarLogical)
-importFrom(httr2,req_auth_bearer_token)
-importFrom(httr2,req_body_json)
-importFrom(httr2,req_body_multipart)
-importFrom(httr2,req_cache)
-importFrom(httr2,req_headers)
-importFrom(httr2,req_method)
-importFrom(httr2,req_perform)
-importFrom(httr2,req_template)
-importFrom(httr2,req_url_query)
-importFrom(httr2,request)
-importFrom(httr2,resp_body_json)
-importFrom(httr2,resp_body_string)
-importFrom(httr2,resp_is_error)
+importFrom(AnVILBase,
+  avbackup,
+  avcopy,
+  avlist,
+  avnotebooks,
+  avnotebooks_delocalize,
+  avnotebooks_localize,
+  avremove,
+  avrestore,
+  avstorage,
+  avtable,
+  avtable_delete,
+  avtable_delete_values,
+  avtable_import,
+  avtable_import_set,
+  avtables,
+  avworkflow_jobs,
+  avworkspace,
+  avworkspace_clone,
+  avworkspace_name,
+  avworkspace_namespace,
+  avworkspaces,
+  cloud_platform,
+  has_avworkspace
+)
+importFrom(BiocBaseUtils,
+  isCharacter,
+  isScalarCharacter,
+  isScalarLogical
+)
+importFrom(httr2,
+  req_auth_bearer_token,
+  req_body_json,
+  req_body_multipart,
+  req_cache,
+  req_headers,
+  req_method,
+  req_perform,
+  req_template,
+  req_url_query,
+  request,
+  resp_body_json,
+  resp_body_string,
+  resp_is_error
+)
 importFrom(jsonlite,fromJSON)
-importFrom(methods,new)
-importFrom(methods,show)
+importFrom(methods,
+  new,
+  show
+)
 importFrom(rjsoncons,jmespath)
-importFrom(utils,URLencode)
-importFrom(utils,stack)
-importFrom(utils,write.table)
+importFrom(utils,
+  URLencode,
+  stack,
+  write.table
+)

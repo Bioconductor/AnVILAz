@@ -1,3 +1,7 @@
+# AnVILAz 1.10.0
+
+* `show()` method for `azure` objects displays the class and platform.
+
 # AnVILAz 1.6.0
 
 ## Bug fixes and minor improvements
